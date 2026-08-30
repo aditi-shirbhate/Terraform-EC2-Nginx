@@ -1,0 +1,12 @@
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+crash.*.log
+terra-key-ec2
+terra-key-ec2.pub
+*.pem
+.vscode/
+.DS_Store
