@@ -136,7 +136,7 @@ This project was built as a hands-on exercise in:
 ## 👤 Author
 
 **Aditi**
-DevOps & Platform Operations Engineer
+DevOps Engineer
 
 ---
 
